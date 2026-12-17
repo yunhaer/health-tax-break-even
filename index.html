@@ -1451,7 +1451,7 @@
     series.forEach(function (p) { if (p.net < minY) minY = p.net; if (p.net > maxY) maxY = p.net; });
     if (!isFinite(minY)) { host.innerHTML = ""; return; }
     var span = Math.max(1, maxY - minY);
-    minY -= span * 0.12;
+    minY = minY <= 0 ? 0 : minY - span * 0.12;
     maxY += span * 0.12;
     var xMax = series[series.length - 1].fin || 1;
     var X = function (v) { return padL + (v / xMax) * (W - padL - padR); };
