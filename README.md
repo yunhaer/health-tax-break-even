@@ -2,8 +2,8 @@
 
 피부양자 탈락 여부와 지역가입자 보험료, 금융소득 2,000만 원 문턱의 실수령 변화까지 한 화면에서 계산합니다.
 
-- 라이브: https://yunhaer.github.io/health-tax-break-even/
-- 개인정보처리방침: https://yunhaer.github.io/health-tax-break-even/privacy.html
+- 라이브: https://yunhaer.com/health-tax-break-even/
+- 개인정보처리방침: https://yunhaer.com/health-tax-break-even/privacy.html
 
 ## 기능
 - 피부양자 소득·재산·사업소득 요건 자동 판정
@@ -23,4 +23,4 @@
 ## 면책
 참고용 계산기이며 법적·세무적 효력이 없습니다. 건강보험 자격과 보험료는 국민건강보험공단이, 세금은 국세청이 실제 자료로 판정합니다.
 
-문의: iamkimuk@gmail.com
+문의: contact@yunhaer.com
